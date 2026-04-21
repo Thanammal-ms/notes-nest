@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    font-family:'poppins',sans-serif;
+    background-color: antiquewhite;
+}
+
+
+.navbar{
+    background-color: rgb(121, 31, 94);
+    color: antiquewhite;
+    padding: 10px;
+    
+}
+.book-container button{
+    background-color: antiquewhite;
+    color: rgb(121, 31, 94) ;
+    border-radius: 10px;
+    padding-top: 2px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 5px;
+    font-size:medium;
+    font-family:  sans-serif;
+    
+}
+.container{
+    padding: 10px;
+    
+    
+}.book-container{
+    padding: 15px;
+    width: 75%;
+    background-color: rgb(121, 31, 94) ;
+    margin: 20px;
+    display: inline-block;
+    vertical-align: top;
+}
+    
+
+
+.book-container h2{
+    color:antiquewhite ;
+
+}
+.add-btn{
+    background-color:  rgb(121, 31, 94) ;
+    color: antiquewhite;
+    border-radius: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 30px;
+    border: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    cursor: pointer;
+}
+.overlay{
+    background-color: black;
+    opacity: 0.8;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: none;
+}
+.popup-box{
+    background-color:  rgb(121, 31, 94);
+    width: 40%;
+    padding: 40px;
+    border-radius: 10px;
+    position: absolute;
+    top: 20%;
+    left: 28%;
+    z-index: 2;
+    display: none;
+    
+}
+
+.popup-box input{
+    color:  antiquewhite;
+    background: transparent;
+    border: none;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+    border-bottom: solid  antiquewhite 2px;
+}
+.popup-box textarea{
+    background: transparent;
+    color: antiquewhite;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+    border: solid antiquewhite 2px;
+}
+.popup-box h2{
+    color:antiquewhite ;
+} 
+.popup-box button{
+    color:rgb(121, 31, 94)  ;
+    font-weight: bold;
+    font-size: medium;
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border-radius: 10px;
+    background-color: antiquewhite ;
+    margin: 5px;
+    cursor: pointer;
+}
+.popup-box input:focus{
+    outline: none;
+}
+
+.popup-box textarea:focus{
+    outline: none;
+}

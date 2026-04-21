@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!--
+  Project: Notes Nest
+  Author: Thanammal M S
+  Description: Notes app with add/delete functionality using HTML, CSS, JavaScript
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Nest</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="navbar">
+        <h1>Notes Nest</h1>
+    </div>
+   
+     <div class="container">
+        <div class="book-container">
+            <h2>Harry Potter and the Philosopher's Stone</h2>
+            <h5>J. K. Rowling</h5>
+            <p>A young boy named Harry Potter discovers that he is a wizard and
+joins Hogwarts School of Witchcraft and Wizardry. There he learns
+magic, makes friends, and uncovers the mystery of the Philosopher's
+Stone while facing the dark wizard Voldemort.</p>
+<button class="btn" onclick="btndelete(event)">delete</button>
+        </div>
+         
+    <div class="overlay"></div>
+    <div class="popup-box">
+        <h2>Add New Book</h2>
+        <form>
+            <input placeholder="Book Title" id="booktitleinput">
+            <input placeholder="Book Author" id="bookauthorinput">
+            <textarea placeholder="Short Description" id="descriptioninput"></textarea>
+            <button type="button" id="add">Add</button>
+            <button id="cancel">Cancel</button>
+        </form>
+    </div>
+    <button class="add-btn" id="add-popup-btn">+</button>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>
